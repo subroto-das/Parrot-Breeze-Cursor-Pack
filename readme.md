@@ -4,6 +4,24 @@ A Windows cursor pack converted from the **Breeze Xcursor Theme**, bringing the 
 
 > This is an independent community conversion. It is not an official Parrot OS or KDE project.
 
+---
+
+## 🖱️ Cursor Preview
+
+<p align="center">
+  <img
+    src="parrot-breeze-cursor-preview.webp.webp"
+    alt="Parrot Breeze Cursor Pack Preview"
+    width="100%"
+  />
+</p>
+
+<p align="center">
+  <i>Complete collection of Parrot Breeze cursor designs.</i>
+</p>
+
+---
+
 ## ✨ Features
 
 - 18 Windows cursor-role `.cur` files
